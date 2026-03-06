@@ -1,0 +1,597 @@
+====================================================================================================
+DETAILED ROCK PHYSICS PROPERTIES FOR MARMOUSI2 HYDROCARBON ZONES
+====================================================================================================
+
+Reference: Martin (2006) Marmousi2 Model
+Back-calculation Temperature: 93.3 C (200 F)
+Water Saturation (Sw): 30%
+API Gravity: 30
+Gas Specific Gravity: 0.6
+Salinity: 35000 ppm
+
+Formation Grouping:
+  - C4/D1/D2: Same rock, fault-separated. multi_fluid_back_calculation → fine-tune ±5%
+  - E1/E2: Same continuous anticline. multi_fluid_back_calculation → fine-tune ±5%
+  - C1/C2/C3: Shared mineralogy. shared_kmat_back_calculation → fine-tune ±15%
+  - A, B: Standalone. constrained_back_calculation (rho_mat 2.55-2.58)
+
+----------------------------------------------------------------------------------------------------
+ZONE A (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1080 m
+  Pore Pressure:            10.70 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           40.88 %
+  Matrix Density (rho_m):   2.560 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9942 g/cc
+  Brine modulus (K_b):      2.5358 GPa
+  HC density (rho_hc):      0.0637 g/cc
+  HC modulus (K_hc):        0.0198 GPa
+  Mix density (Sw=30%):     0.3429 g/cc
+  Mix modulus (Sw=30%):     0.0282 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    12.21 GPa
+  Frame modulus (K_fr):     0.907 GPa
+  Shear modulus (mu):       0.586 GPa
+  K_fr/K_m ratio:           0.0742
+  K_frame consistency:      0.0672 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                     5.117        0.899
+  Mu (GPa):                        0.586        0.586
+  M modulus (GPa):                 5.899        1.681
+  Lambda (GPa):                    4.726        0.508
+  Young modulus E (GPa):           1.695        1.445
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         1753         1028
+  Vs (m/s):                          553          607
+  Vp/Vs:                           3.170        1.694
+  Vp predicted (m/s):                          1028.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             1.920        1.590
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.4447       0.2324
+  Lambda/Mu:                       8.059        0.866
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          3366         1635
+  Shear Imp (g/cc*m/s):             1062          965
+
+----------------------------------------------------------------------------------------------------
+ZONE B (OIL)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1700 m
+  Pore Pressure:            16.84 MPa
+  Fluid Type:               OIL
+  GOR (max):                609 scf/bbl
+
+POROSITY AND MATRIX
+  Porosity (phi):           39.98 %
+  Matrix Density (rho_m):   2.568 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9966 g/cc
+  Brine modulus (K_b):      2.5857 GPa
+  HC density (rho_hc):      0.4807 g/cc
+  HC modulus (K_hc):        0.5067 GPa
+  Mix density (Sw=30%):     0.6354 g/cc
+  Mix modulus (Sw=30%):     0.6678 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    9.88 GPa
+  Frame modulus (K_fr):     3.016 GPa
+  Shear modulus (mu):       0.784 GPa
+  K_fr/K_m ratio:           0.3052
+  K_frame consistency:      0.1813 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                     5.633        3.927
+  Mu (GPa):                        0.784        0.784
+  M modulus (GPa):                 6.678        4.973
+  Lambda (GPa):                    5.110        3.404
+  Young modulus E (GPa):           2.249        2.206
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         1855         1640
+  Vs (m/s):                          635          652
+  Vp/Vs:                           2.921        2.515
+  Vp predicted (m/s):                          1640.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             1.940        1.850
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.4336       0.4061
+  Lambda/Mu:                       6.515        4.340
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          3599         3034
+  Shear Imp (g/cc*m/s):             1232         1206
+
+----------------------------------------------------------------------------------------------------
+ZONE C1 (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1250 m
+  Pore Pressure:            12.39 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           36.33 %
+  Matrix Density (rho_m):   2.600 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9948 g/cc
+  Brine modulus (K_b):      2.5496 GPa
+  HC density (rho_hc):      0.0742 g/cc
+  HC modulus (K_hc):        0.0234 GPa
+  Mix density (Sw=30%):     0.3504 g/cc
+  Mix modulus (Sw=30%):     0.0333 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    20.97 GPa
+  Frame modulus (K_fr):     3.214 GPa
+  Shear modulus (mu):       1.729 GPa
+  K_fr/K_m ratio:           0.1532
+  K_frame consistency:      0.2327 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                     7.656        3.242
+  Mu (GPa):                        1.729        1.729
+  M modulus (GPa):                 9.962        5.547
+  Lambda (GPa):                    6.504        2.089
+  Young modulus E (GPa):           4.824        4.404
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         2210         1770
+  Vs (m/s):                          921          988
+  Vp/Vs:                           2.400        1.791
+  Vp predicted (m/s):                          1770.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.040        1.770
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.3949       0.2737
+  Lambda/Mu:                       3.761        1.208
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          4508         3133
+  Shear Imp (g/cc*m/s):             1879         1749
+
+----------------------------------------------------------------------------------------------------
+ZONE C2 (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1300 m
+  Pore Pressure:            12.88 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           32.40 %
+  Matrix Density (rho_m):   2.600 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9950 g/cc
+  Brine modulus (K_b):      2.5536 GPa
+  HC density (rho_hc):      0.0773 g/cc
+  HC modulus (K_hc):        0.0245 GPa
+  Mix density (Sw=30%):     0.3526 g/cc
+  Mix modulus (Sw=30%):     0.0348 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    23.40 GPa
+  Frame modulus (K_fr):     4.822 GPa
+  Shear modulus (mu):       2.719 GPa
+  K_fr/K_m ratio:           0.2061
+  K_frame consistency:      0.3688 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                     9.290        4.822
+  Mu (GPa):                        2.719        2.719
+  M modulus (GPa):                12.915        8.447
+  Lambda (GPa):                    7.477        3.009
+  Young modulus E (GPa):           7.432        6.867
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         2480         2131
+  Vs (m/s):                         1138         1209
+  Vp/Vs:                           2.179        1.763
+  Vp predicted (m/s):                          2132.9
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.100        1.860
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.3666       0.2627
+  Lambda/Mu:                       2.750        1.107
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          5208         3964
+  Shear Imp (g/cc*m/s):             2390         2249
+
+----------------------------------------------------------------------------------------------------
+ZONE C3 (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1150 m
+  Pore Pressure:            11.39 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           38.59 %
+  Matrix Density (rho_m):   2.600 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9945 g/cc
+  Brine modulus (K_b):      2.5415 GPa
+  HC density (rho_hc):      0.0680 g/cc
+  HC modulus (K_hc):        0.0213 GPa
+  Mix density (Sw=30%):     0.3460 g/cc
+  Mix modulus (Sw=30%):     0.0303 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    19.37 GPa
+  Frame modulus (K_fr):     2.504 GPa
+  Shear modulus (mu):       1.333 GPa
+  K_fr/K_m ratio:           0.1293
+  K_frame consistency:      0.1836 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                     6.877        2.536
+  Mu (GPa):                        1.333        1.333
+  M modulus (GPa):                 8.655        4.313
+  Lambda (GPa):                    5.988        1.647
+  Young modulus E (GPa):           3.757        3.403
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         2080         1584
+  Vs (m/s):                          816          881
+  Vp/Vs:                           2.549        1.798
+  Vp predicted (m/s):                          1584.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.000        1.720
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.4090       0.2761
+  Lambda/Mu:                       4.491        1.235
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          4160         2724
+  Shear Imp (g/cc*m/s):             1632         1515
+
+----------------------------------------------------------------------------------------------------
+ZONE C4 (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1900 m
+  Pore Pressure:            18.83 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           24.99 %
+  Matrix Density (rho_m):   2.596 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9973 g/cc
+  Brine modulus (K_b):      2.6016 GPa
+  HC density (rho_hc):      0.1131 g/cc
+  HC modulus (K_hc):        0.0376 GPa
+  Mix density (Sw=30%):     0.3784 g/cc
+  Mix modulus (Sw=30%):     0.0533 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    26.16 GPa
+  Frame modulus (K_fr):     8.487 GPa
+  Shear modulus (mu):       5.499 GPa
+  K_fr/K_m ratio:           0.3244
+  K_frame consistency:      0.7797 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                    12.904        8.398
+  Mu (GPa):                        5.499        5.499
+  M modulus (GPa):                20.235       15.730
+  Lambda (GPa):                    9.238        4.733
+  Young modulus E (GPa):          14.444       13.540
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         3025         2783
+  Vs (m/s):                         1576         1645
+  Vp/Vs:                           1.919        1.692
+  Vp predicted (m/s):                          2792.1
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.210        2.030
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.3137       0.2315
+  Lambda/Mu:                       1.680        0.861
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          6685         5649
+  Shear Imp (g/cc*m/s):             3483         3339
+
+----------------------------------------------------------------------------------------------------
+ZONE D1 (OIL)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1900 m
+  Pore Pressure:            18.83 MPa
+  Fluid Type:               OIL
+  GOR (max):                686 scf/bbl
+
+POROSITY AND MATRIX
+  Porosity (phi):           23.54 %
+  Matrix Density (rho_m):   2.596 g/cc
+  Note: Fault-separated from C4, shares K_mat
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9973 g/cc
+  Brine modulus (K_b):      2.6016 GPa
+  HC density (rho_hc):      0.4675 g/cc
+  HC modulus (K_hc):        0.4857 GPa
+  Mix density (Sw=30%):     0.6264 g/cc
+  Mix modulus (Sw=30%):     0.6425 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    26.16 GPa
+  Frame modulus (K_fr):     9.106 GPa
+  Shear modulus (mu):       5.499 GPa
+  K_fr/K_m ratio:           0.3481
+  K_frame consistency:      0.4705 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                    12.904       10.335
+  Mu (GPa):                        5.499        5.499
+  M modulus (GPa):                20.235       17.666
+  Lambda (GPa):                    9.238        6.669
+  Young modulus E (GPa):          14.444       14.011
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         3025         2874
+  Vs (m/s):                         1576         1604
+  Vp/Vs:                           1.919        1.792
+  Vp predicted (m/s):                          2869.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.210        2.140
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.3137       0.2738
+  Lambda/Mu:                       1.680        1.213
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          6685         6150
+  Shear Imp (g/cc*m/s):             3483         3433
+
+----------------------------------------------------------------------------------------------------
+ZONE D2 (OIL)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    1900 m
+  Pore Pressure:            18.83 MPa
+  Fluid Type:               OIL
+  GOR (max):                686 scf/bbl
+
+POROSITY AND MATRIX
+  Porosity (phi):           23.54 %
+  Matrix Density (rho_m):   2.596 g/cc
+  Note: Fault-separated from C4, shares K_mat
+
+FLUID PROPERTIES
+  Brine density (rho_b):    0.9973 g/cc
+  Brine modulus (K_b):      2.6016 GPa
+  HC density (rho_hc):      0.4675 g/cc
+  HC modulus (K_hc):        0.4857 GPa
+  Mix density (Sw=30%):     0.6264 g/cc
+  Mix modulus (Sw=30%):     0.6425 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    26.16 GPa
+  Frame modulus (K_fr):     9.106 GPa
+  Shear modulus (mu):       5.499 GPa
+  K_fr/K_m ratio:           0.3481
+  K_frame consistency:      0.4705 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                    12.904       10.335
+  Mu (GPa):                        5.499        5.499
+  M modulus (GPa):                20.235       17.666
+  Lambda (GPa):                    9.238        6.669
+  Young modulus E (GPa):          14.444       14.011
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         3025         2874
+  Vs (m/s):                         1576         1604
+  Vp/Vs:                           1.919        1.792
+  Vp predicted (m/s):                          2869.0
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.210        2.140
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.3137       0.2738
+  Lambda/Mu:                       1.680        1.213
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):          6685         6150
+  Shear Imp (g/cc*m/s):             3483         3433
+
+----------------------------------------------------------------------------------------------------
+ZONE E1 (GAS)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    3000 m
+  Pore Pressure:            29.72 MPa
+  Fluid Type:               GAS
+
+POROSITY AND MATRIX
+  Porosity (phi):           11.55 %
+  Matrix Density (rho_m):   2.620 g/cc
+
+FLUID PROPERTIES
+  Brine density (rho_b):    1.0014 g/cc
+  Brine modulus (K_b):      2.6868 GPa
+  HC density (rho_hc):      0.1697 g/cc
+  HC modulus (K_hc):        0.0642 GPa
+  Mix density (Sw=30%):     0.4192 g/cc
+  Mix modulus (Sw=30%):     0.0908 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    33.36 GPa
+  Frame modulus (K_fr):     17.984 GPa
+  Shear modulus (mu):       15.515 GPa
+  K_fr/K_m ratio:           0.5390
+  K_frame consistency:      0.9432 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                    22.365       17.928
+  Mu (GPa):                       15.515       15.515
+  M modulus (GPa):                43.052       38.615
+  Lambda (GPa):                   12.022        7.584
+  Young modulus E (GPa):          37.804       36.125
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         4200         4045
+  Vs (m/s):                         2521         2564
+  Vp/Vs:                           1.666        1.578
+  Vp predicted (m/s):                          4051.5
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.440        2.360
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.2184       0.1642
+  Lambda/Mu:                       0.775        0.489
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):         10248         9546
+  Shear Imp (g/cc*m/s):             6151         6051
+
+----------------------------------------------------------------------------------------------------
+ZONE E2 (OIL)
+----------------------------------------------------------------------------------------------------
+
+BASIC PARAMETERS
+  Depth:                    3050 m
+  Pore Pressure:            30.22 MPa
+  Fluid Type:               OIL
+  GOR (max):                1100 scf/bbl
+
+POROSITY AND MATRIX
+  Porosity (phi):           10.73 %
+  Matrix Density (rho_m):   2.620 g/cc
+  Note: Same continuous anticline as E1, shares K_mat
+
+FLUID PROPERTIES
+  Brine density (rho_b):    1.0016 g/cc
+  Brine modulus (K_b):      2.6906 GPa
+  HC density (rho_hc):      0.4266 g/cc
+  HC modulus (K_hc):        0.4296 GPa
+  Mix density (Sw=30%):     0.5991 g/cc
+  Mix modulus (Sw=30%):     0.5744 GPa
+
+FRAME AND MINERAL MODULI
+  Mineral modulus (K_m):    33.36 GPa
+  Frame modulus (K_fr):     19.065 GPa
+  Shear modulus (mu):       15.515 GPa
+  K_fr/K_m ratio:           0.5714
+  K_frame consistency:      1.0666 GPa
+
+SATURATED MODULI
+                                  Water-wet   HC-charged
+  K_sat (GPa):                    22.365       20.269
+  Mu (GPa):                       15.515       15.515
+  M modulus (GPa):                43.052       40.957
+  Lambda (GPa):                   12.022        9.926
+  Young modulus E (GPa):          37.804       37.084
+
+VELOCITIES
+                                  Water-wet   HC-charged
+  Vp (m/s):                         4200         4123
+  Vs (m/s):                         2521         2538
+  Vp/Vs:                           1.666        1.625
+  Vp predicted (m/s):                          4114.4
+
+DENSITY
+                                  Water-wet   HC-charged
+  Bulk density (g/cc):             2.440        2.410
+
+ELASTIC RATIOS
+                                  Water-wet   HC-charged
+  Poisson ratio (nu):             0.2184       0.1949
+  Lambda/Mu:                       0.775        0.640
+
+IMPEDANCES
+                                  Water-wet   HC-charged
+  Acoustic Imp (g/cc*m/s):         10248         9936
+  Shear Imp (g/cc*m/s):             6151         6117
+
+====================================================================================================
+END OF REPORT
+====================================================================================================
