@@ -36,7 +36,8 @@ Dependencies: NumPy, SciPy, Matplotlib, Pandas.
 │   ├── 2_simulate_reservoir_scenarios.py # Forward modeling at multiple saturations
 │   ├── 3_plot_scenarios.py              # Scenario visualization
 │   ├── back_calculate.py                # Back-calculation of porosity and frame modulus
-│   └── sensitivity_comparison.py        # VP vs AI vs resistivity sensitivity analysis
+│   ├── sensitivity_comparison.py        # VP vs AI vs resistivity sensitivity analysis
+│   └── csem_detectability/              # 1D CSEM detectability check (see its own README)
 │
 ├── output/                               # Pre-computed outputs
 │   ├── classification_zone.npz          # Pixel-level lithology classification (7 classes, 10 HC zones)
@@ -155,6 +156,10 @@ Code: MIT License (see [LICENSE](LICENSE))
 
 Data: CC BY 4.0
 
+Exception: `scripts/csem_detectability/dipole1d/` contains the Dipole1D 1D CSEM forward-modelling code, Copyright 2007–2009 Kerry Key (Scripps Institution of Oceanography), distributed under the GNU GPL v3 or later. See `scripts/csem_detectability/README.md` for details. The data products and all other scripts do not depend on it.
+
 ## Acknowledgments
 
-The original Marmousi2 model was developed under U.S. Department of Energy funding through the "Next Generation Numerical Modeling" project at the University of Houston Allied Geophysical Laboratories.
+We thank Gary S. Martin, Robert Wiley, and Kurt J. Marfurt, and the University of Houston Allied Geophysical Laboratories, for creating the Marmousi2 elastic model and making it publicly available (Martin, G. S., Wiley, R., and Marfurt, K. J., 2006, *Marmousi2: An elastic upgrade for Marmousi*, The Leading Edge, 25(2), 156–166).
+
+We thank Kerry Key for making the Dipole1D 1D CSEM forward-modelling code openly available (Key, K., 2009, *1D inversion of multicomponent, multifrequency marine CSEM data*, Geophysics 74(2), F9–F20). Dipole1D is used for the CSEM detectability analysis (paper Section 4.3) and is redistributed in `scripts/csem_detectability/dipole1d/` under its GPL-3 license.
