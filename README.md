@@ -2,9 +2,9 @@
 
 Physically consistent resistivity models derived from the Marmousi2 elastic model, making joint seismic-EM inversion research and CSEM benchmarking possible. Includes pre-computed data, Python scripts for the full workflow, and multiple saturation scenarios.
 
-**Paper:** Under review — details will be added after publication.
+**Paper:** Accepted in *Applied Computing and Geosciences* (Elsevier). DOI will be added upon publication.
 
-**Zenodo archive:** [![DOI]()]()
+**Zenodo archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21754423.svg)](https://doi.org/10.5281/zenodo.21754423)
 
 ## Overview
 
@@ -148,7 +148,11 @@ Resistivity is ~263x more sensitive than P-wave velocity for distinguishing sub-
 
 ## Citation
 
-Citation details will be added after publication.
+To cite the dataset:
+
+> Yogi, I. B. S., Hermana, M., Soleimani, H., Kannan, S., Baskaran, V., & Mousa, A. (2026). *Marmousi2-Res: Multi-Saturation Resistivity Extension to the Marmousi2 Model* (Version v1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21754423
+
+The DOI above always resolves to the most recent version. The accompanying paper is accepted in *Applied Computing and Geosciences* (Elsevier); its citation will be added upon publication.
 
 ## License
 
